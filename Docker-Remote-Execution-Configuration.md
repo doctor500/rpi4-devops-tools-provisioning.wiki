@@ -7,10 +7,10 @@ docker context create remote ‐‐docker "host=ssh://pi@rpi4_local_address"
 
 here's the example
 ```
-docker context create remote ‐‐docker "host=ssh://pi@192.168.0.100"
+docker context create myrpi ‐‐docker "host=ssh://pi@192.168.0.100"
 ```
 
 docker context example usage
 ```
-docker ‐‐context remote ps
+docker ‐‐context myrpi ps
 ```
